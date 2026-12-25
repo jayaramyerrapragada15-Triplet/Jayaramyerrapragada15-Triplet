@@ -13,8 +13,6 @@ honestly — but I'm genuinely excited about AI and where it's heading.
 
 - 🎓 B.Tech CSE (AIML) | VIT Bhopal University
 - 📅 Batch of 2025
-- 🆔 Reg. No. 25BAI10286
-- 📍 Currently in my first year, learning the basics
 
 ---
 
@@ -37,6 +35,5 @@ once I feel confident enough.
 
 ## Currently
 
-- 📚 Completing my Digital Literacy project (CSE0001)
 - 🛠️ Setting up my online presence across platforms
-- 👨‍💻 Larning more programming languages 
+- 👨‍💻 Learning more programming languages 
